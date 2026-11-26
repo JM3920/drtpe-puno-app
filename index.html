@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#031a56">
+<meta name="description" content="Descarga la app de la Dirección Regional de Trabajo y Promoción del Empleo de Puno: empleo, formalización y derechos laborales, sin internet y en cuatro idiomas.">
+<title>App DRTPE Puno</title>
+<style>
+:root{--red:#c40006;--red-soft:#fdecec;--navy:#031a56;--navy-2:#1b3f91;--ink:#1f2328;--muted:#5d646d;--line:#e4e6ea;--bg:#f4f5f7;--card:#fff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
+header.top img{height:44px;width:auto;display:block}
+header.top span{margin-left:auto;font-size:.8rem;font-weight:700;color:var(--red);background:var(--red-soft);padding:4px 10px;border-radius:99px;white-space:nowrap}
+.hero{background:linear-gradient(140deg,var(--navy),var(--navy-2) 60%,#7c0d22);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;padding-top:36px;padding-bottom:40px}
+.hero h1{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.12}
+.hero p.lead{margin-top:12px;font-size:1.08rem;color:#dbe2f2;max-width:34em}
+.cami{justify-self:center;width:min(230px,58vw);aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid rgba(255,255,255,.9);box-shadow:0 12px 40px rgba(0,0,0,.35);background:#fff}
+.cami img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+.dl{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;min-height:58px;padding:0 28px;border-radius:16px;background:#fff;color:var(--navy);font-weight:800;font-size:1.12rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .15s}
+.dl:active{transform:scale(.97)}
+.dl svg{width:24px;height:24px;color:var(--red)}
+.meta{margin-top:12px;font-size:.88rem;color:#c9d3ea}
+main section{padding:36px 0}
+main section+section{border-top:1px solid var(--line)}
+h2{font-size:1.45rem;color:var(--navy);margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:18px}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:12px}
+ol.steps li{position:relative;counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 66px;min-height:64px}
+ol.steps li:before{content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:800}
+ol.steps b{display:block;color:var(--navy)}
+ol.steps small{color:var(--muted);font-size:.9rem}
+.note{margin-top:14px;background:#fdf1dc;color:#5c3800;border-radius:14px;padding:12px 14px;font-size:.93rem}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.ic{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--red-soft);color:var(--red)}
+.ic svg{width:24px;height:24px}
+.card b{display:block;color:var(--navy)}
+.card p{color:var(--muted);font-size:.93rem;margin-top:2px}
+.qr{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.qr img{width:min(280px,72vw);height:auto;background:#fff;padding:14px;border-radius:18px;border:1px solid var(--line);box-shadow:0 6px 24px rgba(3,26,86,.1)}
+.qr code{font-size:.82rem;color:var(--muted);overflow-wrap:anywhere}
+footer{background:var(--navy);color:#cfd8ee;font-size:.88rem}
+footer .wrap{padding-top:24px;padding-bottom:28px;display:grid;gap:6px}
+footer b{color:#fff}
+@media (min-width:760px){
+ .hero .wrap{grid-template-columns:1.3fr .7fr;padding-top:56px;padding-bottom:60px}
+ .grid{grid-template-columns:1fr 1fr}
+ ol.steps{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><img src="logo.webp" alt="Dirección Regional de Trabajo y Promoción del Empleo Puno"><span>Versión de prueba</span></div></header>
+
+<div class="hero"><div class="wrap">
+ <div>
+  <h1>App DRTPE Puno</h1>
+  <p class="lead">Empleo, formalización y derechos laborales en tu celular. Funciona sin internet, en castellano, quechua, aymara e inglés, y con Cami, tu asistente virtual.</p>
+  <a class="dl" id="dl" href="#" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>Descargar para Android</a>
+  <p class="meta" id="meta">Versión 0.3.0 · Android 7.0 o superior · Gratis</p>
+ </div>
+ <div class="cami"><img src="cami.jpg" alt="Cami, asistente virtual de la DRTPE Puno"></div>
+</div></div>
+
+<main class="wrap">
+ <section>
+  <h2>Cómo instalarla</h2>
+  <p class="sub">Toma un minuto. Como aún no está en Google Play, Android pide un permiso adicional.</p>
+  <ol class="steps">
+   <li><b>Descarga el archivo</b><small>Toca «Descargar para Android». Se guardará en Descargas como DRTPE-Puno.apk.</small></li>
+   <li><b>Ábrelo</b><small>Toca la notificación de descarga o busca el archivo en la carpeta Descargas.</small></li>
+   <li><b>Permite la instalación</b><small>Si Android lo pide, toca «Configuración» y activa «Permitir de esta fuente» para tu navegador.</small></li>
+   <li><b>Instala y abre la app</b><small>Toca «Instalar». Si aparece un aviso de Play Protect, elige «Instalar de todas formas».</small></li>
+  </ol>
+  <p class="note">El aviso aparece porque la app todavía no se descarga desde Google Play. Descárgala solo desde esta página oficial del proyecto.</p>
+ </section>
+
+ <section>
+  <h2>Qué encontrarás</h2>
+  <p class="sub">Toda la información funciona sin internet.</p>
+  <div class="grid">
+   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><div><b>Empleo</b><p>Bolsa de trabajo, Certificado Único Laboral, orientación vocacional y convocatorias.</p></div></div>
+   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M5 12v9h14v-9"/></svg></span><div><b>Formalízate</b><p>Ruta para formalizar tu negocio, REMYPE y tipos de contrato de trabajo.</p></div></div>
+   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Prevención</b><p>Defensa legal gratuita, inspección y seguridad en el trabajo.</p></div></div>
+   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><b>Cami, asistente virtual</b><p>Responde tus dudas laborales en tu idioma. Con internet usa inteligencia artificial, solo con tu permiso.</p></div></div>
+   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M14 2v5h5M9 13h7M9 17h7"/></svg></span><div><b>CV con IA</b><p>Arma tu currículum desde una foto, elige un modelo y descárgalo en PDF. No se guarda en ningún lugar.</p></div></div>
+   <div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></span><div><b>Cuatro idiomas</b><p>Castellano, quechua, aymara e inglés.</p></div></div>
+  </div>
+ </section>
+
+ <section class="qr" id="qr-sec">
+  <h2>Escanea para descargar</h2>
+  <p class="sub">Abre la cámara de tu celular y apunta al código.</p>
+  <img src="qr.png" alt="Código QR para abrir esta página" onerror="document.getElementById('qr-sec').hidden=true">
+  <code id="here"></code>
+ </section>
+</main>
+
+<footer><div class="wrap">
+ <div><b>Dirección Regional de Trabajo y Promoción del Empleo – Puno</b> · Jr. Ayacucho N° 658, Puno · (051) 451274</div>
+ <div>Asesor: Dr. Calderon Vilca Edwin Fredy · Directora Regional de Trabajo y Promoción del Empleo: Abg. Choquehuanca Calsina Carmen B. · Estudiantes: Morales, Martinel y Chambilla</div>
+ <div>La app no guarda tus datos personales.</div>
+</div></footer>
+
+<script>
+/* El enlace de descarga se arma solo desde la dirección de GitHub Pages:
+   https://USUARIO.github.io/REPOSITORIO/  →  la última versión publicada en Releases.
+   Si la página se aloja en otro sitio, escribe aquí el enlace directo a la APK. */
+const APK_NAME="DRTPE-Puno.apk";
+const APK_URL_MANUAL="";
+(function(){
+  let url=APK_URL_MANUAL;
+  const h=location.hostname,m=h.match(/^([a-z0-9-]+)\.github\.io$/i);
+  if(!url&&m){
+    const repo=location.pathname.split("/").filter(Boolean)[0]||(m[1]+".github.io");
+    url=`https://github.com/${m[1]}/${repo}/releases/latest/download/${APK_NAME}`;
+  }
+  const a=document.getElementById("dl");
+  if(url)a.href=url;else{a.href=APK_NAME}
+  document.getElementById("here").textContent=location.href.replace(/[#?].*$/,"");
+})();
+</script>
+</body>
+</html>
